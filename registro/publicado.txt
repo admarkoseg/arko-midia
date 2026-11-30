@@ -21,3 +21,4 @@ Sex 13/11 Reserva de áreas comuns (remarcado para 22/11) · carrossel · id 179
 25/11 Reels animado: leitura de placa · reels · id 18173121421463830 · publicado em 25/11 às 18h04
 26/11 sem taxa extra · imagem · id 18123537928964871 · publicado em 26/11 às 11h31
 27/11 Black Friday: entregas · carrossel · id 17920348131265109 · publicado em 27/11 às 18h01
+30/11 LGPD · carrossel · id 18602854030069359 · publicado em 30/11 às 11h32
